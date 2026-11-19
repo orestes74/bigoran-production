@@ -1,0 +1,13 @@
+{
+  "original": "/home/westadmin/workspace/movie/m13/project/production_v3/qc/originals/cutM1_before_layout.png",
+  "candidate": "/home/westadmin/workspace/movie/m13/project/production_v3/qc/proposals/cutM1_layout_first.png",
+  "current": "/home/westadmin/workspace/movie/m13/project/production_v3/stills/cutM1_edit.png",
+  "fixes": [
+    "doorway figure restored to a full-body actor instead of floating portrait",
+    "duplicate waiting figure on left removed"
+  ],
+  "remaining_review": [
+    "scale of carried telescope tube and separation from base"
+  ],
+  "sha256": "e6074194c0c41012fdb8355c557988d8621e5de0ae651934e2eab0226565fd3a"
+}

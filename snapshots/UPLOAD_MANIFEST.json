@@ -1,0 +1,240 @@
+{
+  "snapshot_time": "2026-11-19 17:24:33 KST",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 214,
+      "sha256": "5e65c26f9dfc752f0ba9d93674a2a97b32c7e71cad51b6192cb49b6b28bb6405"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2885,
+      "sha256": "c0c1ee20cbf9e3f0ae506f3bc493998beb28a6a8e543437727b79c859de89c3a"
+    },
+    {
+      "path": "docs/ASSETS.md",
+      "bytes": 1265,
+      "sha256": "368cbb5d9a5faf49be0125e74607275fd1a2b47dea368b3162f6945921b98371"
+    },
+    {
+      "path": "docs/AUDIO_CUES.md",
+      "bytes": 1983,
+      "sha256": "ef338d32e5245b781be0803a18ed70bd094d55442c17815d788a33178a5b2f72"
+    },
+    {
+      "path": "docs/MODELS.md",
+      "bytes": 1103,
+      "sha256": "1d0d19273438f6591360fe09efc70fe374ab7f8ba27c0f85cd6b9761978f95ca"
+    },
+    {
+      "path": "docs/PIPELINE.md",
+      "bytes": 2027,
+      "sha256": "4e3ee31ccb1e9ac84817b24d77d3c48697967a820c3bc5911372200823e21d6d"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 4509,
+      "sha256": "ad3ad10cdff55b61ad91ff4ef3e38f98f1fc0566c2110344450417d751e0e8fb"
+    },
+    {
+      "path": "docs/RUNBOOK.md",
+      "bytes": 1589,
+      "sha256": "9d0486e392c9ab7a824f98d051799a36c655207205d3ac14fbe8380e9e6a7650"
+    },
+    {
+      "path": "previews/adult_hair_only_v3_comparison.jpg",
+      "bytes": 487020,
+      "sha256": "911aa60e2dc07cba87ccfc90d130b91334f04559087cf283d8a18990ebdbb0c6"
+    },
+    {
+      "path": "previews/progress_contact.jpg",
+      "bytes": 1767298,
+      "sha256": "abce79dbee0af91d87ba3993ab0503de86547db2acc2a7ac106c00c661682bac"
+    },
+    {
+      "path": "previews/reference_smoke.jpg",
+      "bytes": 114386,
+      "sha256": "4179b18cb3e83dae5134c24313259364befbff2e355f28f2e444b57c2e6d27d9"
+    },
+    {
+      "path": "snapshots/animatic_v3_validation.json",
+      "bytes": 224,
+      "sha256": "eda74996e5487a98e4ce160028868acbb82e95caa4a85569cd2a0722aca83f09"
+    },
+    {
+      "path": "snapshots/cuts.json",
+      "bytes": 15253,
+      "sha256": "b83bd85888cd4fcb876419b1a25bacc746f95aacee0479da07142b5677804109"
+    },
+    {
+      "path": "snapshots/model_hashes.tsv",
+      "bytes": 2869,
+      "sha256": "79cb28b841cd2edb7acf3a8159596db7f9effae73092c109577ae3a9bbe282ac"
+    },
+    {
+      "path": "snapshots/new_models.json",
+      "bytes": 1341,
+      "sha256": "8159a1212fba7316b9d3a89d6e57ec7e80c9e3289fabf26f32404cd34f63329e"
+    },
+    {
+      "path": "snapshots/preflight.json",
+      "bytes": 197,
+      "sha256": "097ff81b4dc113e3c801ba1c6f6158f3d5b464fe2d5a6a4f4e84936fc5ef409e"
+    },
+    {
+      "path": "snapshots/production_log.txt",
+      "bytes": 4850,
+      "sha256": "7401c82c2642c73e2b4e3f324baa1e53944c14cdab8bdad4c9277908327048f4"
+    },
+    {
+      "path": "snapshots/progress.json",
+      "bytes": 205,
+      "sha256": "3bd644b5e1837e9b13864216d8bbcc335615a9d69e4c3609353b5036fe152fe5"
+    },
+    {
+      "path": "snapshots/qc_12a.json",
+      "bytes": 407,
+      "sha256": "827de4737b13fec567e576b683b37cabd30c157b69424161a48b95ed4ae44074"
+    },
+    {
+      "path": "snapshots/qc_21d_applied.json",
+      "bytes": 451,
+      "sha256": "3feeb6f56ac2990c65355e68850205ec7ed24978d434b4403c3d00d76855439f"
+    },
+    {
+      "path": "snapshots/qc_M1_applied.json",
+      "bytes": 640,
+      "sha256": "8957d061c44ec3b0005b0332446f49321808d9b809f6816149f01aa6c8376245"
+    },
+    {
+      "path": "snapshots/reference_contract.json",
+      "bytes": 2630,
+      "sha256": "9dca5a1488884fd4227172a7ebd69be675e70adfaf52169a5f8d4d1f3b914e4a"
+    },
+    {
+      "path": "snapshots/smoke_status.json",
+      "bytes": 202,
+      "sha256": "1ce76674962266a1163ae5fc847307d67e5a35771ec8ae31acdbdebdbbc7b2a0"
+    },
+    {
+      "path": "source_snapshots/README.md",
+      "bytes": 636,
+      "sha256": "7101ec063ff7c935c8183b6fbb2b1e0c6c4fab8d989a9168ccdd8ae05cd5cb58"
+    },
+    {
+      "path": "source_snapshots/production_v1/scripts/batch.py",
+      "bytes": 15107,
+      "sha256": "740f20d79f728d7daaae59c20c9595cef00e1f299a63a1f7d15ffa0eb858f081"
+    },
+    {
+      "path": "source_snapshots/production_v1/scripts/finish_m13.py",
+      "bytes": 5600,
+      "sha256": "1c5d6ca6eb4c1f557c0850bd6087b10e47b1abf9f853d62b8605e4451a52dea2"
+    },
+    {
+      "path": "source_snapshots/production_v1/scripts/produce.py",
+      "bytes": 5805,
+      "sha256": "9db5c0a3c28d110d8d6059e3cffe7fc697f5c5c6777e1735a909769211bedcf6"
+    },
+    {
+      "path": "source_snapshots/production_v1/scripts/prop_reference.py",
+      "bytes": 1564,
+      "sha256": "5a876426dc44a9d666b17251ad18b03cda6ba891242c7cbfccd9d50d5e5a302c"
+    },
+    {
+      "path": "source_snapshots/production_v1/scripts/start.sh",
+      "bytes": 561,
+      "sha256": "12b0de19d1fcdab9bbd88c6b8c711371698e02749d5d9f626b6cf570c8c132bb"
+    },
+    {
+      "path": "source_snapshots/production_v2_character_fix/scripts/hair_only_test.py",
+      "bytes": 4171,
+      "sha256": "c944226856fba85969b83064625cc6eed3251d5a20a4627dbd66325a633e4576"
+    },
+    {
+      "path": "source_snapshots/production_v2_character_fix/scripts/reference_scene_test.py",
+      "bytes": 4985,
+      "sha256": "814d7fef2c9b624065187176add4fc8ec407115ef833a8b9f5ae025d88eba177"
+    },
+    {
+      "path": "source_snapshots/production_v2_character_fix/scripts/sheet_hair_only.py",
+      "bytes": 5220,
+      "sha256": "ad1acb61f320ced20dcf39976e12927d2b424e9dbf2acf3e03881be6838649ea"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/collect_qc.py",
+      "bytes": 1893,
+      "sha256": "e48b2b8418755fc3ca5c0ed70ba821f809fcf2b0bccf1292347184e28c7aee6a"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/orchestrate.py",
+      "bytes": 2926,
+      "sha256": "689bb45e203012023e12109717d4f9e9542164d0f13184b1fc26da61b7de1f3d"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/prepare_models.py",
+      "bytes": 4788,
+      "sha256": "764621a6b5b2ea2695a57d7f0f7aaa57b7833dbdfff7a66cd78ed64ff302b004"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/qc_21d.py",
+      "bytes": 2028,
+      "sha256": "ebe09c743cc93aa27b1136a6b152d007e6295c9d76e2e5fb2b38c6d6f7f5e2ce"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/qc_m1.py",
+      "bytes": 2568,
+      "sha256": "c6872db87e9ea0aa174ffd4c62b7c19c86557cd203aa801fccfce139e53104fa"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/render.py",
+      "bytes": 38146,
+      "sha256": "9f036f262b2d2caaae3c85aae0c50696d22c4f54d6a809d6118b62c263f34f5a"
+    },
+    {
+      "path": "source_snapshots/production_v3/scripts/start.sh",
+      "bytes": 551,
+      "sha256": "c906e78815ed242f65d10617474cc107734fadbad3d7176aa9b0eccc35fe806b"
+    },
+    {
+      "path": "source_snapshots/scripts/build_report.py",
+      "bytes": 11094,
+      "sha256": "1a184c34c252a9f2d298debd70669cad1ded51cd0dbbda1f94d4fa02e1a5e50b"
+    },
+    {
+      "path": "source_snapshots/scripts/comfy_supervisor.sh",
+      "bytes": 425,
+      "sha256": "611c96934a9c9c157e1bac30c03f6365feeb645b26838576105ea14a52309f81"
+    },
+    {
+      "path": "source_snapshots/scripts/make_jobs.py",
+      "bytes": 16275,
+      "sha256": "710216827c921cb11ea424126494805226db9a0895c253fe323d5fe532b43ee3"
+    },
+    {
+      "path": "source_snapshots/scripts/models.yaml",
+      "bytes": 406,
+      "sha256": "a2933dcf0fcbd096b2166aeb42508cc94c6990fb76b49466e3c3e7c28ed63263"
+    },
+    {
+      "path": "source_snapshots/scripts/queue_runner.py",
+      "bytes": 13472,
+      "sha256": "990217135bc3c5b19faa46704b797eee7838437f02f4256b88f09669f9a337aa"
+    },
+    {
+      "path": "source_snapshots/scripts/run_comfy.sh",
+      "bytes": 1052,
+      "sha256": "147bf8b822a0c1168cef4d0249fd49270b3d89bf189f51e4c1239d91ab36f9e2"
+    },
+    {
+      "path": "source_snapshots/scripts/verify_hashes.sh",
+      "bytes": 548,
+      "sha256": "bb81605b535946d4312cd5ca90ab6b0f2ea3f8103d510116254f71be3539a1d9"
+    },
+    {
+      "path": "storyboard/BIGORAN_STORYBOARD_FINAL.md",
+      "bytes": 25349,
+      "sha256": "fd43971bf81cab5f5b03248bad3440decae959bae005d48c544f0da4c2d9ce2f"
+    }
+  ]
+}

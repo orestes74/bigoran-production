@@ -1,0 +1,64 @@
+{
+  "user_instruction": "previews 폴더의 이미지가 기준. 성인은 기존 얼굴/그림체 그대로, 머리만 조금 더 길게.",
+  "reference_directory": "/home/westadmin/workspace/movie/m13/project/previews",
+  "references": [
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/equipment_B2_contact_v2.jpg",
+      "sha256": "862222ddbc6f54320e4ef0e06d0cf4b21bd59e031c2eba9e80152996d7d4de43"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/faces_adult_contact.jpg",
+      "sha256": "69cc72f0095c83fdca279b6c377e6bfff0c481bb9ba8d81250f48573afe54e66"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/faces_child_contact.jpg",
+      "sha256": "3d2769a75dfdecf92589f95db39d7de15f06e8e2aa67dc952dafcbbb00cbcfa1"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/faces_pairing_contact.jpg",
+      "sha256": "e52db72c80e044e441ddbf70cedca4e065e790e4ecdc61e9212e1a35ecb378a3"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/faces_pairing_contact_v2.jpg",
+      "sha256": "1fe5e9c9ea26f3dd9c495b80830f86b313f3463113a0349237f6478ab970ea15"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/pilot_start_contact.jpg",
+      "sha256": "05429b2a57c045c67345161038754bcff24144300bc24fabdfa29c36c35ec919"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/sheets_contact.jpg",
+      "sha256": "97aa2df04dd32e4488ffc84589d3a2ad5eafb969a8909c0b8e928e1cabc324a3"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/style_test_contact.jpg",
+      "sha256": "6335783e238d54d11187b4a01fb58c0a848d81013126a7de522c157a3ce6e697"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/styletest_model_contact.jpg",
+      "sha256": "ff2edb92059351115ad4c7671725b65298455a4300f564b497505e50636e8720"
+    },
+    {
+      "path": "/home/westadmin/workspace/movie/m13/project/previews/wan_pilot_frames_contact.jpg",
+      "sha256": "1a53980a3343253b8223560f267ae42bc45b527205d56765f88a3e106fd3389c"
+    }
+  ],
+  "locked_features": [
+    "face shape",
+    "eyes",
+    "nose",
+    "mouth",
+    "age impression",
+    "pencil/watercolor style",
+    "child character"
+  ],
+  "allowed_change": [
+    "adult hair: modestly longer side hair and tapered nape"
+  ],
+  "disallowed": [
+    "redesigning character",
+    "chin-length bob",
+    "generic text-only character generation"
+  ],
+  "existing_workprint_status": "superseded for character identity; retain for timing/M13 reference only"
+}

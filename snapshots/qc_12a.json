@@ -1,0 +1,12 @@
+{
+  "fix": "hands-only insert cropped to exclude duplicate faces",
+  "original": "/home/westadmin/workspace/movie/m13/project/production_v3/qc/originals/cut12a_before_crop.png",
+  "crop": [
+    135,
+    350,
+    775,
+    710
+  ],
+  "current": "/home/westadmin/workspace/movie/m13/project/production_v3/stills/cut12a_edit.png",
+  "sha256": "7cc760de1b658e1e456359947869b5b8ace14bd0b2252570251f1ea6244ba680"
+}

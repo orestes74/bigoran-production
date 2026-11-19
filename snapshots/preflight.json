@@ -1,0 +1,8 @@
+{
+  "shots": 43,
+  "seconds": 275,
+  "qwen_graph_schema": "passed",
+  "reference_files": "all exist",
+  "all_shots_have_scene": "passed",
+  "new_weights": "download and hash verification pending"
+}

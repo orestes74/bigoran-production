@@ -1,0 +1,22 @@
+# Generated media / models / private runtime files
+*.mp4
+*.mov
+*.mkv
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.fits
+*.fit
+*.env
+.env*
+*.log
+__pycache__/
+.venv/
+venv/
+models/
+credentials*
+secrets/
+comfy/
+clips/
+references/

@@ -1,0 +1,10 @@
+{
+  "actual_execution": "passed",
+  "outputs": [
+    "27",
+    "2",
+    "17"
+  ],
+  "reference_conditioning": true,
+  "character_match": "requires final visual review; not guaranteed by schema checks"
+}
